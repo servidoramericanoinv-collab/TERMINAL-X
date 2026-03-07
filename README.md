@@ -1,4 +1,4 @@
-# TERMINAL-X
+✏️# TERMINAL-X
 TERMINAL X | Sales Intelligence Engine
 
 **Plataforma de prospección automatizada de alto nivel impulsada por IA.**
@@ -25,5 +25,17 @@ El archivo `main.py` contiene la lógica asíncrona que permite:
 - [ ] Integración de interfaz de usuario (Dashboard).
 - [ ] Conexión de base de datos para leads calificados.
 
+---## 📬 Contacto y Colaboración
+Si eres un inversionista o desarrollador interesado en la fase de escalamiento de **Terminal X**, puedes contactarme directamente:
+
+* **LinkedIn:** [Tu Perfil Aquí]
+* **Email:** [Tu Correo Aquí]
+* **Web:** [Tu Sitio si tienes]
+
 ---
+
+## ⚖️ Licencia
+Este proyecto está bajo la **Licencia MIT**, lo que permite la colaboración abierta manteniendo la integridad del autor original.
+
+> **Nota:** Terminal X es un proyecto en desarrollo activo. Para acceso a la API privada o demos personalizadas, por favor solicita una credencial de acceso
 *Propiedad Intelectual de Terminal X - 2026. Proyecto en fase de escalamiento.*
