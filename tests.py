@@ -1,4 +1,4 @@
-fastapi
+Moviendo prueba.py a carpeta backend".fastapi
 uvicorn
 python-dotenv
 openai
