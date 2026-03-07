@@ -7,8 +7,16 @@
 
 ## 📈 Nuestra Propuesta de Valor
 Terminal X automatiza la fase más crítica del proceso de ventas: la investigación de mercado y la calificación de leads. Nuestro motor reduce el tiempo de prospección de horas a segundos.
+### 🛠️ Stack Tecnológico Definido
+* **Frontend:** React.js (Interfaz de usuario con Cards de estado dinámicas).
+* **Backend:** Python con FastAPI (Procesamiento asíncrono de alto rendimiento).
+* **BBDD:** PostgreSQL / MongoDB (Histórico de prospección).
+* **Fuentes de Datos:** LinkedIn API, SerpAPI (Google News), Web Scraping automatizado.
 
-### 🛠️ Stack Tecnológico (MVP)
+### 📋 Módulos del Pipeline
+1. **Investigación:** Scaneo de LinkedIn y Social Media.
+2. **Cualificación:** Algoritmo de scoring (Lead Qualification).
+3. **Generación:** Outreach Materials & Interview Scripts generados por IA.
 * **Core:** Python 3.11 (Ejecución asíncrona avanzada).
 * **Análisis:** Integración nativa con OpenAI GPT-4o para el procesamiento de lenguaje natural.
 * **Agilidad:** Procesamiento paralelo de múltiples fuentes (LinkedIn, Noticias, Web).
