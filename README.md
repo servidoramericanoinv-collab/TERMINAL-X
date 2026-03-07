@@ -1,5 +1,5 @@
-✏️# TERMINAL-X
-TERMINAL X | Sales Intelligence Engine
+🚀 TERMINAL X | Motor de Inteligencia.
+✏️ Sales Intelligence Engine
 
 **Plataforma de prospección automatizada de alto nivel impulsada por IA.**
 
